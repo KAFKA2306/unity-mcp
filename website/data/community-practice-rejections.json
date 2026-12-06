@@ -3,6 +3,23 @@
   "classifier_version": 2,
   "items": [
     {
+      "url": "https://note.com/_word/n/nf6396b2792d1",
+      "title": "TripoをClaude Codeから使ってみよう！｜word｜AIで稼げるか本気で検証中",
+      "source": "note",
+      "source_id": "note-sitemap",
+      "rejected_at": "2026-12-06T22:28:29.959Z",
+      "classifier_version": 2,
+      "score": 10,
+      "decision": "reject-no-implementation",
+      "signals": [
+        "vrchat-in-body:+2",
+        "procedural-title:+3",
+        "technical-evidence>=2:+2",
+        "procedure-evidence>=3:+2",
+        "code-block:+1"
+      ]
+    },
+    {
       "url": "https://note.com/kitune_lemon/n/nf4293867fa44",
       "title": "【続報】UDM Proの「3分ごとに止まる」問題、Ubiquitiに報告したら修正版が届いた｜れもんきつね",
       "source": "note",
