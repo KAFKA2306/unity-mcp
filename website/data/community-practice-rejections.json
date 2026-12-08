@@ -3,6 +3,22 @@
   "classifier_version": 2,
   "items": [
     {
+      "url": "https://zenn.dev/tansokutech/articles/27d814c7bf12d2",
+      "title": "VRChatの受付、入口からちゃんと見える？ PC版で公開前に試す方法",
+      "source": "Zenn",
+      "source_id": "zenn-vrchat",
+      "rejected_at": "2026-12-08T21:34:00.842Z",
+      "classifier_version": 2,
+      "score": 10,
+      "decision": "reject-no-implementation",
+      "signals": [
+        "vrchat-in-title:+3",
+        "procedural-title:+3",
+        "technical-evidence>=2:+2",
+        "procedure-evidence>=3:+2"
+      ]
+    },
+    {
       "url": "https://note.com/_word/n/nf6396b2792d1",
       "title": "TripoをClaude Codeから使ってみよう！｜word｜AIで稼げるか本気で検証中",
       "source": "note",
