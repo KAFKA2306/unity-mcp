@@ -3,6 +3,21 @@
   "classifier_version": 2,
   "items": [
     {
+      "url": "https://kohavrog.com/steam-frame-rma",
+      "title": "Steam Frameが充電できない！修理の問い合わせ先と新品交換までの手順 | こはろぐ",
+      "source": "こはろぐ",
+      "source_id": "kohavrog-unity-blender-index",
+      "rejected_at": "2026-12-13T18:26:21.882Z",
+      "classifier_version": 2,
+      "score": 7,
+      "decision": "reject-no-implementation",
+      "signals": [
+        "vrchat-in-body:+2",
+        "procedural-title:+3",
+        "procedure-evidence>=3:+2"
+      ]
+    },
+    {
       "url": "https://zenn.dev/kagu3/articles/87e18d14fbeef5",
       "title": "VRゴーグルなしでもOK！VRChatで自宅からITエンジニアと交流しよう",
       "source": "Zenn",

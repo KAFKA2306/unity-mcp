@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "classifier_version": 2,
-  "generated_at": "2026-12-08T21:34:00.842Z",
+  "generated_at": "2026-12-13T18:26:21.882Z",
   "review_policy": "Automated discovery plus technical-practice scoring. Promote to community-practice.json only after source metadata and practical content are manually or agent-verified.",
   "items": [
     {
@@ -976,6 +976,38 @@
       ]
     },
     {
+      "title": "VRChat向けワールドアセット制作フローざっくり解説",
+      "url": "https://zenn.dev/somahc/articles/c84726b9737617",
+      "author": "Sigreni",
+      "source": "Zenn",
+      "source_id": "zenn-vrchat",
+      "published_at": "2026-12-13",
+      "topics": [
+        "VRChat",
+        "Unity",
+        "Blender",
+        "shader",
+        "lighting"
+      ],
+      "tools": [],
+      "first_discovered_at": "2026-12-13T18:26:21.882Z",
+      "last_verified_at": "2026-12-13T18:26:21.882Z",
+      "review_status": "discovered",
+      "evidence_type": "community-practice-candidate",
+      "quality_version": 2,
+      "quality_status": "accepted",
+      "quality_score": 15,
+      "quality_decision": "accept",
+      "quality_signals": [
+        "vrchat-in-title:+3",
+        "technical-title:+3",
+        "procedural-title:+3",
+        "technical-evidence>=2:+2",
+        "technical-evidence>=5:+2",
+        "procedure-evidence>=3:+2"
+      ]
+    },
+    {
       "title": "Cats なしで Blenderの表情シェイプキーを整理する手順（並べ替え・削除・FBX書き出し前の点検／4.5 LTS・5.1・5.2）",
       "url": "https://zenn.dev/sec_madoguchi/articles/blender-shapekeys-tidy-without-cats",
       "author": "情シス窓口",
@@ -1308,6 +1340,38 @@
         "implementation-evidence>=2:+2",
         "implementation-evidence>=5:+1",
         "procedure-evidence>=3:+2"
+      ]
+    },
+    {
+      "title": "【VRChat】AIにアバター改変を手伝ってもらおう！ Codex × Unity MCPの導入方法 - Qiita",
+      "url": "https://qiita.com/JUN_chan/items/2ba2a57b942264b4543b",
+      "author": "JUN_chan",
+      "source": "Qiita",
+      "source_id": "qiita-unity",
+      "published_at": "2026-12-14",
+      "topics": [
+        "VRChat",
+        "Unity",
+        "avatar",
+        "outfit fitting",
+        "automation"
+      ],
+      "tools": [],
+      "first_discovered_at": "2026-12-13T18:26:21.882Z",
+      "last_verified_at": "2026-12-13T18:26:21.882Z",
+      "review_status": "discovered",
+      "evidence_type": "community-practice-candidate",
+      "quality_version": 2,
+      "quality_status": "accepted",
+      "quality_score": 14,
+      "quality_decision": "accept",
+      "quality_signals": [
+        "vrchat-in-title:+3",
+        "technical-title:+3",
+        "procedural-title:+3",
+        "technical-evidence>=2:+2",
+        "procedure-evidence>=3:+2",
+        "code-block:+1"
       ]
     },
     {
