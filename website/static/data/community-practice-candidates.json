@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "classifier_version": 2,
-  "generated_at": "2026-12-13T18:26:21.882Z",
+  "generated_at": "2026-12-15T07:05:17.151Z",
   "review_policy": "Automated discovery plus technical-practice scoring. Promote to community-practice.json only after source metadata and practical content are manually or agent-verified.",
   "items": [
     {
@@ -2514,6 +2514,36 @@
         "technical-evidence>=2:+2",
         "technical-evidence>=5:+2",
         "procedure-evidence>=3:+2"
+      ]
+    },
+    {
+      "title": "VRChat のルービックキューブは Shader の State Machine で作れるか?",
+      "url": "https://zenn.dev/tshr/articles/vrchat-shader-cube",
+      "author": "OGINO Toshihiro",
+      "source": "Zenn",
+      "source_id": "zenn-vrchat",
+      "published_at": "2026-12-15",
+      "topics": [
+        "VRChat",
+        "Unity",
+        "avatar",
+        "shader"
+      ],
+      "tools": [],
+      "first_discovered_at": "2026-12-15T07:05:17.151Z",
+      "last_verified_at": "2026-12-15T07:05:17.151Z",
+      "review_status": "discovered",
+      "evidence_type": "community-practice-candidate",
+      "quality_version": 2,
+      "quality_status": "accepted",
+      "quality_score": 11,
+      "quality_decision": "accept",
+      "quality_signals": [
+        "vrchat-in-title:+3",
+        "technical-title:+3",
+        "technical-evidence>=2:+2",
+        "procedure-evidence>=3:+2",
+        "code-block:+1"
       ]
     },
     {
