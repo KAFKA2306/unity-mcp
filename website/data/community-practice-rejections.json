@@ -3,6 +3,22 @@
   "classifier_version": 2,
   "items": [
     {
+      "url": "https://zenn.dev/jonson2nd/articles/6fc9d4fb4970a3",
+      "title": "BOOTH商品ページから「改変レシピ」を集めるChrome拡張をAIと作った記録 ── OGP解析と公式JSONの二段構え",
+      "source": "Zenn",
+      "source_id": "zenn-vrchat",
+      "rejected_at": "2026-12-16T04:31:50.342Z",
+      "classifier_version": 2,
+      "score": 8,
+      "decision": "reject-no-implementation",
+      "signals": [
+        "vrchat-in-body:+2",
+        "procedural-title:+3",
+        "procedure-evidence>=3:+2",
+        "code-block:+1"
+      ]
+    },
+    {
       "url": "https://kohavrog.com/steam-frame-rma",
       "title": "Steam Frameが充電できない！修理の問い合わせ先と新品交換までの手順 | こはろぐ",
       "source": "こはろぐ",
