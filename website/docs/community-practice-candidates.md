@@ -9,7 +9,7 @@ slug: /community-practice/candidates
 
 このページは GitHub Actions が定期探索した **未検証候補** です。第二世代classifierでイベント・日記・一般記事を除外していますが、正確性や現行仕様との適合は保証しません。検証後に採用した記事だけ [検証済みカタログ](/community-practice) へ移します。
 
-現在の候補: **106件**
+現在の候補: **108件**
 
 | score | 公開日 | 記事 | 出典 | 検出トピック |
 | ---: | --- | --- | --- | --- |
@@ -38,6 +38,7 @@ slug: /community-practice/candidates
 | 16 | 2025-12-19 | [【VRChat】デバッグとテストの基本：Debug.Log・ClientSimの使い方 \| ういやまラボ](https://uhiyama-lab.com/ja/notes/vrchat/udonsharp-debugging-testing) | ういやまラボ | VRChat, Unity, UdonSharp, networking |
 | 16 | 2025-02-03 | [【VRChat】『あなたらしさ』は髪色から！アバターの髪色を簡単＆自由に改変する方法と最強ツールを紹介します！ \| こはろぐ](https://kohavrog.com/hair_customize) | こはろぐ | VRChat, Unity, Blender, avatar, outfit fitting, shader, lighting, optimization |
 | 16 | 2023-12-05 | [【AAO: Avatar Optimizer】できる範囲でやるアバター最適化 - 一年中こたつ出てる](https://kxn4t.hatenablog.com/entry/2023/12/05/200641) | Hatena Blog | VRChat, Unity, Blender, avatar, outfit fitting, armature, shape keys, Expression Menu, Animator, PhysBone, networking, shader, lighting, optimization, automation |
+| 15 | 2026-12-16 | [【Unity/VRM】MixamoやFBXダンスで「肩がねじれる・脇が潰れる」原因をクォータニオン分解で直すC#実装（無料診断＆モーション配](https://zenn.dev/goreunzip/articles/e08651ba332f66) | Zenn | VRChat, Unity, Blender, avatar, armature, shape keys, automation |
 | 15 | 2026-12-13 | [VRChat向けワールドアセット制作フローざっくり解説](https://zenn.dev/somahc/articles/c84726b9737617) | Zenn | VRChat, Unity, Blender, shader, lighting |
 | 15 | 2026-11-30 | [Cats なしで Blenderの表情シェイプキーを整理する手順（並べ替え・削除・FBX書き出し前の点検／4.5 LTS・5.1・5.2）](https://zenn.dev/sec_madoguchi/articles/blender-shapekeys-tidy-without-cats) | Zenn | VRChat, Blender, avatar, armature, shape keys |
 | 15 | 2026-09-28 | [【VRChat】アバターのアップロード完了を『音』で知らせてくれる無料ツール！だらだら改変に終止符を！ \| こはろぐ](https://kohavrog.com/upload_sound) | こはろぐ | VRChat, Unity, Blender, avatar |
@@ -64,6 +65,7 @@ slug: /community-practice/candidates
 | 14 | 2025-12-19 | [【VRChat】テレポーターを作る：プレイヤーを瞬間移動させる方法 \| ういやまラボ](https://uhiyama-lab.com/ja/notes/vrchat/udonsharp-gimmick-teleporter) | ういやまラボ | VRChat, Unity, UdonSharp, networking |
 | 14 | 2025-12-19 | [【VRChat】UdonSharpの変数とデータ型：int・float・GameObjectの基礎 \| ういやまラボ](https://uhiyama-lab.com/ja/notes/vrchat/udonsharp-variables-datatypes) | ういやまラボ | VRChat, Unity, avatar, UdonSharp, lighting |
 | 14 | 2025-12-14 | [衣装の貫通をつまんで直せる！「EreMorph」でメッシュを直感的に編集しちゃおう！【VRChat】 \| こはろぐ](https://kohavrog.com/eremorph) | こはろぐ | VRChat, Unity, Blender, avatar, outfit fitting, weight editing, armature, shape keys, PhysBone |
+| 13 | 2026-12-16 | [【Unity/VRM】髪・衣装の貫通と「視線の棒立ち感」を数学的に解決するC#実装と無料診断ツール](https://zenn.dev/goreunzip/articles/8bf3307017fbb6) | Zenn | VRChat, Unity, avatar, outfit fitting, armature, shape keys, networking, automation |
 | 13 | 2026-11-19 | [紫のうさぎ の3DモデルをVRChatで動かしたい](https://zenn.dev/mcp/articles/96b3b19810e14c) | Zenn | VRChat, Unity, Blender, avatar, outfit fitting, armature, shape keys, PhysBone, shader, lighting, optimization |
 | 13 | 2026-09-09 | [【VRChat】ポータルで他のワールドへつなぐ：玄関と廊下は別物 \| ういやまラボ](https://uhiyama-lab.com/ja/notes/vrchat/world-portals) | ういやまラボ | VRChat, UdonSharp |
 | 13 | 2026-09-08 | [【VRChat】外部画像でポスターを貼り替える：頼む係を持ち続ける \| ういやまラボ](https://uhiyama-lab.com/ja/notes/vrchat/world-image-loading) | ういやまラボ | VRChat, UdonSharp, shader |

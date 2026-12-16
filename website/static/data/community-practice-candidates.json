@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "classifier_version": 2,
-  "generated_at": "2026-12-15T07:05:17.151Z",
+  "generated_at": "2026-12-16T19:38:28.250Z",
   "review_policy": "Automated discovery plus technical-practice scoring. Promote to community-practice.json only after source metadata and practical content are manually or agent-verified.",
   "items": [
     {
@@ -976,6 +976,41 @@
       ]
     },
     {
+      "title": "【Unity/VRM】MixamoやFBXダンスで「肩がねじれる・脇が潰れる」原因をクォータニオン分解で直すC#実装（無料診断＆モーション配",
+      "url": "https://zenn.dev/goreunzip/articles/e08651ba332f66",
+      "author": "Goreunzip Unity/VRM Dev",
+      "source": "Zenn",
+      "source_id": "zenn-vrchat",
+      "published_at": "2026-12-16",
+      "topics": [
+        "VRChat",
+        "Unity",
+        "Blender",
+        "avatar",
+        "armature",
+        "shape keys",
+        "automation"
+      ],
+      "tools": [],
+      "first_discovered_at": "2026-12-16T19:38:28.250Z",
+      "last_verified_at": "2026-12-16T19:38:28.250Z",
+      "review_status": "discovered",
+      "evidence_type": "community-practice-candidate",
+      "quality_version": 2,
+      "quality_status": "accepted",
+      "quality_score": 15,
+      "quality_decision": "accept",
+      "quality_signals": [
+        "vrchat-in-body:+2",
+        "technical-title:+3",
+        "procedural-title:+3",
+        "technical-evidence>=2:+2",
+        "implementation-evidence>=2:+2",
+        "procedure-evidence>=3:+2",
+        "code-block:+1"
+      ]
+    },
+    {
       "title": "VRChat向けワールドアセット制作フローざっくり解説",
       "url": "https://zenn.dev/somahc/articles/c84726b9737617",
       "author": "Sigreni",
@@ -1895,6 +1930,41 @@
         "technical-evidence>=5:+2",
         "implementation-evidence>=2:+2",
         "procedure-evidence>=3:+2"
+      ]
+    },
+    {
+      "title": "【Unity/VRM】髪・衣装の貫通と「視線の棒立ち感」を数学的に解決するC#実装と無料診断ツール",
+      "url": "https://zenn.dev/goreunzip/articles/8bf3307017fbb6",
+      "author": "Goreunzip Unity/VRM Dev",
+      "source": "Zenn",
+      "source_id": "zenn-vrchat",
+      "published_at": "2026-12-16",
+      "topics": [
+        "VRChat",
+        "Unity",
+        "avatar",
+        "outfit fitting",
+        "armature",
+        "shape keys",
+        "networking",
+        "automation"
+      ],
+      "tools": [],
+      "first_discovered_at": "2026-12-16T19:38:28.250Z",
+      "last_verified_at": "2026-12-16T19:38:28.250Z",
+      "review_status": "discovered",
+      "evidence_type": "community-practice-candidate",
+      "quality_version": 2,
+      "quality_status": "accepted",
+      "quality_score": 13,
+      "quality_decision": "accept",
+      "quality_signals": [
+        "vrchat-in-body:+2",
+        "technical-title:+3",
+        "procedural-title:+3",
+        "technical-evidence>=2:+2",
+        "procedure-evidence>=3:+2",
+        "code-block:+1"
       ]
     },
     {
