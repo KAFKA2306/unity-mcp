@@ -3,6 +3,22 @@
   "classifier_version": 2,
   "items": [
     {
+      "url": "https://zenn.dev/lemolatoon3/articles/udoncl-opencl-and-ml-runtime-plus-compiler",
+      "title": "VRChat向けにコンパイルするOpenCL / ONNX / Tritonコンパイラとランタイムを作っている話",
+      "source": "Zenn",
+      "source_id": "zenn-vrchat",
+      "rejected_at": "2026-12-17T10:32:15.774Z",
+      "classifier_version": 2,
+      "score": 8,
+      "decision": "reject-no-implementation",
+      "signals": [
+        "vrchat-in-title:+3",
+        "technical-evidence>=2:+2",
+        "procedure-evidence>=3:+2",
+        "code-block:+1"
+      ]
+    },
+    {
       "url": "https://zenn.dev/jonson2nd/articles/6fc9d4fb4970a3",
       "title": "BOOTH商品ページから「改変レシピ」を集めるChrome拡張をAIと作った記録 ── OGP解析と公式JSONの二段構え",
       "source": "Zenn",
