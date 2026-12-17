@@ -9,7 +9,7 @@ slug: /community-practice/candidates
 
 このページは GitHub Actions が定期探索した **未検証候補** です。第二世代classifierでイベント・日記・一般記事を除外していますが、正確性や現行仕様との適合は保証しません。検証後に採用した記事だけ [検証済みカタログ](/community-practice) へ移します。
 
-現在の候補: **108件**
+現在の候補: **109件**
 
 | score | 公開日 | 記事 | 出典 | 検出トピック |
 | ---: | --- | --- | --- | --- |
@@ -112,6 +112,7 @@ slug: /community-practice/candidates
 | 10 | 2024-11-19 | [【VRChat】選択したメッシュの情報を合計して表示してくれる君を作った - 一年中こたつ出てる](https://kxn4t.hatenablog.com/entry/2024/11/19/121414) | Hatena Blog | VRChat, Unity |
 | 10 | 2024-09-26 | [【VRChat】複数のアニメーションファイル間で操作するBlendShapeの対象を統一する君を作った - 一年中こたつ出てる](https://kxn4t.hatenablog.com/entry/2024/09/26/232100) | Hatena Blog | VRChat, Unity, avatar, shape keys |
 | 10 | 2024-02-23 | [たったの5秒！「JustSS」を使ってアバターの透過画像を超簡単に撮影しよう！【Unity・VRChat】 \| こはろぐ](https://kohavrog.com/justss) | こはろぐ | VRChat, Unity, Blender, avatar |
+| 9 | 2026-12-17 | [VRChatワールドに「夫の声で話すAI」を置いた話 ― 55秒の声からのボイスクローンとVoicemeeterの沼](https://zenn.dev/namiciro/articles/37e33cc69e1b07) | Zenn | VRChat, avatar |
 | 9 | 2026-11-08 | [VRChat ワールド制作でインスタンスをまたぐことができる「世界ランキング」を作った話 - Qiita](https://qiita.com/haru452/items/9bf94574c9e727009a69) | Qiita | VRChat, Unity |
 | 9 | 2026-09-29 | [Tauri + RustでVRChatのログを監視してワールド訪問セッションを記録する](https://zenn.dev/locu/articles/231c4c1ff5896e) | Zenn | VRChat, networking |
 | 9 | 2026-09-09 | [【VRChat】プログラムの4つの部品：変数・if・for・関数 \| ういやまラボ](https://uhiyama-lab.com/ja/notes/vrchat/udonsharp-csharp-basics) | ういやまラボ | VRChat, UdonSharp, lighting |

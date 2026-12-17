@@ -3,6 +3,20 @@
   "classifier_version": 2,
   "items": [
     {
+      "url": "https://note.com/kskmmbt/n/n179760281d48",
+      "title": "柊ツルギ語録とその経緯｜オタ活久",
+      "source": "note",
+      "source_id": "note-sitemap",
+      "rejected_at": "2026-12-17T19:57:48.570Z",
+      "classifier_version": 2,
+      "score": 4,
+      "decision": "reject-no-implementation",
+      "signals": [
+        "vrchat-in-body:+2",
+        "procedure-evidence>=3:+2"
+      ]
+    },
+    {
       "url": "https://zenn.dev/lemolatoon3/articles/udoncl-opencl-and-ml-runtime-plus-compiler",
       "title": "VRChat向けにコンパイルするOpenCL / ONNX / Tritonコンパイラとランタイムを作っている話",
       "source": "Zenn",
