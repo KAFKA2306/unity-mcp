@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "classifier_version": 2,
-  "generated_at": "2026-12-17T19:57:48.570Z",
+  "generated_at": "2026-12-21T11:12:05.788Z",
   "review_policy": "Automated discovery plus technical-practice scoring. Promote to community-practice.json only after source metadata and practical content are manually or agent-verified.",
   "items": [
     {
@@ -971,6 +971,43 @@
         "technical-evidence>=5:+2",
         "implementation-evidence>=2:+2",
         "implementation-evidence>=5:+1",
+        "procedure-evidence>=3:+2",
+        "code-block:+1"
+      ]
+    },
+    {
+      "title": "変換元アバター不要の3D衣装フィットをBVH符号付き距離と24姿勢QPで実装する",
+      "url": "https://zenn.dev/osukeaso/articles/morphforge-avatar-bvh-qp-fitting",
+      "author": "osuke",
+      "source": "Zenn",
+      "source_id": "zenn-vrchat",
+      "published_at": "2026-12-21",
+      "topics": [
+        "VRChat",
+        "Unity",
+        "avatar",
+        "outfit fitting",
+        "weight editing",
+        "armature",
+        "shape keys",
+        "shader",
+        "optimization"
+      ],
+      "tools": [],
+      "first_discovered_at": "2026-12-21T11:12:05.788Z",
+      "last_verified_at": "2026-12-21T11:12:05.788Z",
+      "review_status": "discovered",
+      "evidence_type": "community-practice-candidate",
+      "quality_version": 2,
+      "quality_status": "accepted",
+      "quality_score": 15,
+      "quality_decision": "accept",
+      "quality_signals": [
+        "vrchat-in-body:+2",
+        "technical-title:+3",
+        "procedural-title:+3",
+        "technical-evidence>=2:+2",
+        "technical-evidence>=5:+2",
         "procedure-evidence>=3:+2",
         "code-block:+1"
       ]

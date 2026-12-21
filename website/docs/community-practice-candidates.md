@@ -9,7 +9,7 @@ slug: /community-practice/candidates
 
 このページは GitHub Actions が定期探索した **未検証候補** です。第二世代classifierでイベント・日記・一般記事を除外していますが、正確性や現行仕様との適合は保証しません。検証後に採用した記事だけ [検証済みカタログ](/community-practice) へ移します。
 
-現在の候補: **109件**
+現在の候補: **110件**
 
 | score | 公開日 | 記事 | 出典 | 検出トピック |
 | ---: | --- | --- | --- | --- |
@@ -38,6 +38,7 @@ slug: /community-practice/candidates
 | 16 | 2025-12-19 | [【VRChat】デバッグとテストの基本：Debug.Log・ClientSimの使い方 \| ういやまラボ](https://uhiyama-lab.com/ja/notes/vrchat/udonsharp-debugging-testing) | ういやまラボ | VRChat, Unity, UdonSharp, networking |
 | 16 | 2025-02-03 | [【VRChat】『あなたらしさ』は髪色から！アバターの髪色を簡単＆自由に改変する方法と最強ツールを紹介します！ \| こはろぐ](https://kohavrog.com/hair_customize) | こはろぐ | VRChat, Unity, Blender, avatar, outfit fitting, shader, lighting, optimization |
 | 16 | 2023-12-05 | [【AAO: Avatar Optimizer】できる範囲でやるアバター最適化 - 一年中こたつ出てる](https://kxn4t.hatenablog.com/entry/2023/12/05/200641) | Hatena Blog | VRChat, Unity, Blender, avatar, outfit fitting, armature, shape keys, Expression Menu, Animator, PhysBone, networking, shader, lighting, optimization, automation |
+| 15 | 2026-12-21 | [変換元アバター不要の3D衣装フィットをBVH符号付き距離と24姿勢QPで実装する](https://zenn.dev/osukeaso/articles/morphforge-avatar-bvh-qp-fitting) | Zenn | VRChat, Unity, avatar, outfit fitting, weight editing, armature, shape keys, shader, optimization |
 | 15 | 2026-12-16 | [【Unity/VRM】MixamoやFBXダンスで「肩がねじれる・脇が潰れる」原因をクォータニオン分解で直すC#実装（無料診断＆モーション配](https://zenn.dev/goreunzip/articles/e08651ba332f66) | Zenn | VRChat, Unity, Blender, avatar, armature, shape keys, automation |
 | 15 | 2026-12-13 | [VRChat向けワールドアセット制作フローざっくり解説](https://zenn.dev/somahc/articles/c84726b9737617) | Zenn | VRChat, Unity, Blender, shader, lighting |
 | 15 | 2026-11-30 | [Cats なしで Blenderの表情シェイプキーを整理する手順（並べ替え・削除・FBX書き出し前の点検／4.5 LTS・5.1・5.2）](https://zenn.dev/sec_madoguchi/articles/blender-shapekeys-tidy-without-cats) | Zenn | VRChat, Blender, avatar, armature, shape keys |
