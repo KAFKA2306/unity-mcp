@@ -2,6 +2,559 @@
   "schema_version": 1,
   "classifier_version": 2,
   "seen": {
+    "https://note.com/la_ss_manbou/n/n2e42952dbda0": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/taro_nakamura/n/n6dc07a2fff05": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/quanro/n/nba15eaa31dc3": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/fever_kobo/n/n8a61f9200b17": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/brave_flea5794/n/nfaaa169ff47d": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/maruyamacoffee1/n/n2727eee22f84": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/3357/n/n6f963b58708b": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/ready_finch6288/n/n2b2c47e23fce": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-social-event",
+      "classifier_version": 2,
+      "score": -8
+    },
+    "https://note.com/ooana/n/nda99c8d60975": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/mad_gaimon/n/n777ba013b114": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/easy_quoll8115/n/n73bff5c60b41": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 3
+    },
+    "https://note.com/aposket/n/n692dd70f8fd0": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/angelwing_ent/n/na19a0e6987d4": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/ruriruri1109/n/n91977884a308": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/awai_akari260925/n/n3b31c3f80d55": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/noraintwo/n/na097c5f86dd9": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/yumiimu_0624/n/nf95c99802683": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/shinya_yamahata/n/nf1bce78f13db": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/herokey_turkay/n/nbed36c51d6a6": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/hitokoto_techo/n/nd244ee07270e": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/yoru2ta/n/n7073260e5e78": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/10haru30_uslife/n/nebc71fc5e10e": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 3
+    },
+    "https://note.com/sunflower_m_1112/n/nfa9c3081904a": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/yamada_simple/n/na891f83180da": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/online_ms_pl_rui/n/nd5f10ff703dc": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-social-event",
+      "classifier_version": 2,
+      "score": -8
+    },
+    "https://note.com/fancy_snake6358/n/n616a84e50df5": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/daifuku_archive/n/nf03ea812b9d4": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/tojimakana/n/n63dde104125b": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/right_auk4712/n/nade38561f895": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/ready_viper4076/n/n03d7bddb1718": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/quiet_quail8102/n/nad24e25f4326": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/classm_photo/n/n0a3fa7f2993d": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/tomochi_taitai/n/nf59b568dec51": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/prime_peony317/n/n2f42c124ce35": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/dayseyebellis/n/nde59f99012e7": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/real_ixia8026/n/nb391c8a68b68": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/lovely_tucan3157/n/nf4a7db84891c": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/eight_note3208/n/n27e1136568c8": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-social-event",
+      "classifier_version": 2,
+      "score": -8
+    },
+    "https://note.com/re_blogroom/n/nc62f7cc186d4": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/right_harte3004/n/n3efdeaa2de8c": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/kissaten/n/nab4424cbbd6c": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/ripe_daphne8454/n/nf1e2554b7c82": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/safe_elk8252/n/n01bb4e9bca5a": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/hirayama_kikaku/n/ncd90827b8d6f": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/gnu_jp/n/n0b3ac06f1998": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/tomitomi_0911/n/nd6cca5476021": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/shun_ai_keiei/n/n7461d9393835": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/herokey_turkay/n/n5dcf8027d84e": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/yumeutu/n/n3cb127618d01": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/shun_ai_keiei/n/n89f47f1e1bd3": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/fukuchan110/n/n91b7525857ec": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-social-event",
+      "classifier_version": 2,
+      "score": -5
+    },
+    "https://note.com/vivid_lupine4435/n/n0e0f9e89f944": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/gyuzo_arakawa/n/n376514fbf5b0": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/aibungyoshitsu/n/n3bc75ac0a6cc": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/merry_puma9081/n/n091f749a934f": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/light_pansy2626/n/n70447edc5d77": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/aruku_hukugyo/n/n21f2db75e29c": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/alert_dunlin8536/n/nd681f906750f": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/bubu_desu/n/nd48f787682ed": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/ample_pika7429/n/n4c852d5f3b84": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/honno_hitotoki/n/nbb7f9fde8aee": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/popox/n/nc02468964701": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/noble_sheep7549/n/na2012f8de6e5": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/hsp_counseling/n/n5a2c002c3600": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/shiodaaikido/n/nd084f847c351": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/vast_crocus364/n/n177a3d311234": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/large_hebe6934/n/n676d0508e472": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/_tairo2hongo/n/n51f6f76fd6b5": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-social-event",
+      "classifier_version": 2,
+      "score": -8
+    },
+    "https://note.com/senior_invest/n/ne9b0d2aade59": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/sodaterare/n/na55a2cae37d2": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/kotorijyuku/n/n523fef23e3e1": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/akari520/n/n27db7fbebaea": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/kumatarou12/n/na49bd63647f9": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/mmls3852/n/nb21d8044d0c8": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/6st_mfan_note/n/ne9df49e2a05e": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-social-event",
+      "classifier_version": 2,
+      "score": -8
+    },
+    "https://note.com/daisukesugiyama/n/n02bc48dda6dc": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
+    "https://note.com/taiki0916/n/nf44282059180": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/revya/n/nc4bcb37a0466": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 0
+    },
+    "https://note.com/kzstock/n/ncd59bbcf4e3b": {
+      "evaluated_at": "2026-12-27T01:01:31.919Z",
+      "source_id": "note-sitemap",
+      "outcome": "reject-not-vrchat",
+      "classifier_version": 2,
+      "score": 2
+    },
     "https://note.com/masumi_infj_ns/n/nf20ee9159702": {
       "evaluated_at": "2026-12-26T19:42:14.266Z",
       "source_id": "note-sitemap",
@@ -139448,563 +140001,10 @@
       "outcome": "reject-not-vrchat",
       "classifier_version": 2,
       "score": 0
-    },
-    "https://note.com/sei_tamai/n/n11ef8e656db1": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 2
-    },
-    "https://note.com/pt7/n/ne9db45d3816a": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/abikobc/n/n67796fde3757": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/the_one_coaching/n/ne09cbcecafdb": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/karla0806/n/ndce6c6103b62": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/yukikofuyumori/n/nee94e802e2a7": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/shunsizin/n/n7b2ee01434f3": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/growthwell/n/n3d69e5a147de": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 2
-    },
-    "https://note.com/shuta_souzoku/n/n39cbc957323b": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 2
-    },
-    "https://note.com/___blues9/n/n323d3ff675b6": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/hozumi_shobou/n/n67630b3055c3": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 2
-    },
-    "https://note.com/entamelab/n/n37d4b986896f": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/kotobase/n/ndf96b74722b5": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 2
-    },
-    "https://note.com/tonarino_cfo/n/n28a4edad7a8c": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 2
-    },
-    "https://note.com/shien_bunshou/n/nbffad0910da9": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 5
-    },
-    "https://note.com/alford50/n/nfb94d45d6f1a": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 2
-    },
-    "https://note.com/ai_lab_daiki/n/ne6504d96d678": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 5
-    },
-    "https://note.com/clear_sable4587/n/n34e0fb3a9ee4": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/kakiemon/n/nb21654566f6c": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 2
-    },
-    "https://note.com/okakasuspect/n/ne19b197dbd4d": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 2
-    },
-    "https://note.com/polaris_words/n/n47d3eb3168d0": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/nopush_teacher/n/nc0a47b3c387a": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 2
-    },
-    "https://note.com/miyac08/n/n1bda40bae27d": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/wake_x_2_san/n/na20db938881f": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/kounakano/n/n308ac60db000": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 7
-    },
-    "https://note.com/kisha_koku/n/n2e05eb05cbac": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 2
-    },
-    "https://note.com/kuroduct1/n/nf60d33e9df8f": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/tender_oxalis732/n/n73131fcdd074": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/aicolumnwriter/n/n9bef32197ad9": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 2
-    },
-    "https://note.com/crisp_pony6752/n/na783802b0f62": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/en_to_machi/n/nb4255c889ef6": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/attaka3701/n/n3a50bf8479e1": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 2
-    },
-    "https://note.com/kei_honbo/n/n56079df3d116": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/unique_coyote793/n/nd28530323f88": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/optimorrow/n/nadb0f1a9e94d": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/minamisouken01/n/nfbc31fce72f6": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/tasty_guppy7875/n/nd40ff9db2302": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/drmorris/n/ne08dc4874d0a": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/gokurakugadget/n/n10b49b3e7662": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/drmorris/n/nfa12d264cd74": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/themainstream/n/ne480aa2a9f0e": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/cocoro_mente/n/nbe7924888433": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/keiba_koumei/n/n4ef9be3e53b8": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/sybiz/n/nbd8fb7ac44ac": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/eakoumei/n/ndf8a0a86254e": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/prime_duck4944/n/nb87d82c62a5b": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/cocoro_mente/n/n3d7cf09cfb8e": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/matsukiyokon/n/n6d0d9d044315": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/miraiowa/n/n89cbddbf0f22": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/bold_slug9390/n/nde493dd7d744": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/kaede_4330/n/n62196e6276f4": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/k110284/n/ne5719f6a12a6": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 2
-    },
-    "https://note.com/shitamichitabito/n/nbdead7d19ea7": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/rainynwindy701/n/n9059b6bd6ee6": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 2
-    },
-    "https://note.com/4acc_div/n/nca312cecc707": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 5
-    },
-    "https://note.com/rei_neko/n/nc7cd9d860dd7": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/kaede_4330/n/n2e851839ea60": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/hassii/n/n014efeba7d6c": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/otasirom/n/ncec6527248b9": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/hiroyon500/n/n9fdb019f8879": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/kyounimodoruhibi/n/n0f2cdec8182e": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/hiroshi_muto/n/n644332e99a6c": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/inouekazuyuki/n/nf0d7a4fcb101": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 2
-    },
-    "https://note.com/lii_inc/n/ne8313bda6710": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/hiko_mtfuji22/n/n6fc185e16cf7": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/joyous_liger3733/n/n7f83f2bc5c3a": {
-      "evaluated_at": "2026-09-24T08:44:48.001Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/open_racoon3701/n/nd6f1240dc3a5": {
-      "evaluated_at": "2026-09-23T23:57:15.421Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/zooyaa/n/n205a58f80926": {
-      "evaluated_at": "2026-09-23T23:57:15.421Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/machi_honya/n/nad1d8d31d409": {
-      "evaluated_at": "2026-09-23T23:57:15.421Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/akariwriter3/n/nddf5447683a6": {
-      "evaluated_at": "2026-09-23T23:57:15.421Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/hinalife0105/n/n913959233896": {
-      "evaluated_at": "2026-09-23T23:57:15.421Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
-    },
-    "https://note.com/lingerienote/n/nd2e66c0f0a0c": {
-      "evaluated_at": "2026-09-23T23:57:15.421Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 2
-    },
-    "https://note.com/hot_magpie3063/n/ncdfaf96e05a7": {
-      "evaluated_at": "2026-09-23T23:57:15.421Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 2
-    },
-    "https://note.com/iksus25/n/n491cc02c14ca": {
-      "evaluated_at": "2026-09-23T23:57:15.421Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-social-event",
-      "classifier_version": 2,
-      "score": -8
-    },
-    "https://note.com/ripe_peony6219/n/n0726539de0a0": {
-      "evaluated_at": "2026-09-23T23:57:15.421Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 5
-    },
-    "https://note.com/successmind/n/n0c97f0c60cbe": {
-      "evaluated_at": "2026-09-23T23:57:15.421Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 2
-    },
-    "https://note.com/codex_studio/n/ne4f5aa62e742": {
-      "evaluated_at": "2026-09-23T23:57:15.421Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 5
-    },
-    "https://note.com/claudecodestudio/n/nbe1a1b6c0dbe": {
-      "evaluated_at": "2026-09-23T23:57:15.421Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 5
-    },
-    "https://note.com/koun_yorimichi/n/n31832a248320": {
-      "evaluated_at": "2026-09-23T23:57:15.421Z",
-      "source_id": "note-sitemap",
-      "outcome": "reject-not-vrchat",
-      "classifier_version": 2,
-      "score": 0
     }
   },
   "last_run": {
-    "at": "2026-12-26T19:42:14.266Z",
+    "at": "2026-12-27T01:01:31.919Z",
     "status": "partial",
     "classifier_version": 2,
     "title_policy_version": 1,
