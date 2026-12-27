@@ -3,6 +3,23 @@
   "classifier_version": 2,
   "items": [
     {
+      "url": "https://zenn.dev/batabororon/articles/2614b1baaeeb09",
+      "title": "【VRChat・3D制作者向け確定申告2026】BOOTH売上CSV仕訳変換・共同制作レベニューシェア分配・PC40万特例まとめ",
+      "source": "Zenn",
+      "source_id": "zenn-vrchat",
+      "rejected_at": "2026-12-27T19:59:53.404Z",
+      "classifier_version": 2,
+      "score": 11,
+      "decision": "reject-no-implementation",
+      "signals": [
+        "vrchat-in-title:+3",
+        "procedural-title:+3",
+        "technical-evidence>=2:+2",
+        "procedure-evidence>=3:+2",
+        "code-block:+1"
+      ]
+    },
+    {
       "url": "https://note.com/kohadachan/n/n409f06725af5",
       "title": "文化祭の前日の気持ち。｜こはだ",
       "source": "note",
