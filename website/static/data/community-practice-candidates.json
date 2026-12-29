@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "classifier_version": 2,
-  "generated_at": "2026-12-27T10:42:58.842Z",
+  "generated_at": "2026-12-29T11:39:22.170Z",
   "review_policy": "Automated discovery plus technical-practice scoring. Promote to community-practice.json only after source metadata and practical content are manually or agent-verified.",
   "items": [
     {
@@ -705,6 +705,41 @@
       ]
     },
     {
+      "title": "VRM 0.x / 1.0 の ARKit 52 BlendShapes・SpringBone・VRChat Quest 軽量化チェック実務 - Qiita",
+      "url": "https://qiita.com/almighty3d/items/eadc6bd896a6f3a871a6",
+      "author": "almighty3d",
+      "source": "Qiita",
+      "source_id": "qiita-unity",
+      "published_at": "2026-12-29",
+      "topics": [
+        "VRChat",
+        "Unity",
+        "avatar",
+        "weight editing",
+        "armature",
+        "shape keys",
+        "PhysBone"
+      ],
+      "tools": [],
+      "first_discovered_at": "2026-12-29T11:39:22.170Z",
+      "last_verified_at": "2026-12-29T11:39:22.170Z",
+      "review_status": "discovered",
+      "evidence_type": "community-practice-candidate",
+      "quality_version": 2,
+      "quality_status": "accepted",
+      "quality_score": 16,
+      "quality_decision": "accept",
+      "quality_signals": [
+        "vrchat-in-title:+3",
+        "technical-title:+3",
+        "procedural-title:+3",
+        "technical-evidence>=2:+2",
+        "technical-evidence>=5:+2",
+        "procedure-evidence>=3:+2",
+        "code-block:+1"
+      ]
+    },
+    {
       "title": "【VRChat】VRChatワールド制作の環境構築：プロジェクトを作ってSDKパネルを開く | ういやまラボ",
       "url": "https://uhiyama-lab.com/ja/notes/vrchat/world-project-setup",
       "author": "Uhiyama",
@@ -973,6 +1008,40 @@
         "implementation-evidence>=5:+1",
         "procedure-evidence>=3:+2",
         "code-block:+1"
+      ]
+    },
+    {
+      "title": "VRChat VCC / ALCOM 対応の無料アバター性能チェッカーを静的 VPM リポジトリ (index.json) で公開した実装メモ (Unity 2022.3 / MIT) - Qiita",
+      "url": "https://qiita.com/almighty3d/items/fccc34faacad54aed4df",
+      "author": "almighty3d",
+      "source": "Qiita",
+      "source_id": "qiita-unity",
+      "published_at": "2026-12-29",
+      "topics": [
+        "VRChat",
+        "Unity",
+        "avatar",
+        "armature",
+        "shape keys",
+        "Animator",
+        "optimization"
+      ],
+      "tools": [],
+      "first_discovered_at": "2026-12-29T11:39:22.170Z",
+      "last_verified_at": "2026-12-29T11:39:22.170Z",
+      "review_status": "discovered",
+      "evidence_type": "community-practice-candidate",
+      "quality_version": 2,
+      "quality_status": "accepted",
+      "quality_score": 15,
+      "quality_decision": "accept",
+      "quality_signals": [
+        "vrchat-in-title:+3",
+        "technical-title:+3",
+        "procedural-title:+3",
+        "technical-evidence>=2:+2",
+        "technical-evidence>=5:+2",
+        "procedure-evidence>=3:+2"
       ]
     },
     {

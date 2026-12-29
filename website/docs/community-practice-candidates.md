@@ -9,7 +9,7 @@ slug: /community-practice/candidates
 
 このページは GitHub Actions が定期探索した **未検証候補** です。第二世代classifierでイベント・日記・一般記事を除外していますが、正確性や現行仕様との適合は保証しません。検証後に採用した記事だけ [検証済みカタログ](/community-practice) へ移します。
 
-現在の候補: **111件**
+現在の候補: **113件**
 
 | score | 公開日 | 記事 | 出典 | 検出トピック |
 | ---: | --- | --- | --- | --- |
@@ -31,6 +31,7 @@ slug: /community-practice/candidates
 | 17 | 2025-12-19 | [【VRChat】Attributesを活用する：UdonSynced・Header・Rangeの使い方 \| ういやまラボ](https://uhiyama-lab.com/ja/notes/vrchat/udonsharp-attributes) | ういやまラボ | VRChat, Unity, UdonSharp, networking |
 | 17 | 2025-12-19 | [【VRChat】ドアギミックを作る：自動ドア・手動ドアの同期実装 \| ういやまラボ](https://uhiyama-lab.com/ja/notes/vrchat/udonsharp-gimmick-door) | ういやまラボ | VRChat, Unity, Animator, UdonSharp, networking |
 | 17 | 2025-01-24 | [【MA対応】『lilycalInventory』で簡単！アクションメニューから複数の衣装 ＆ 小物を自由に着せ替えちゃおう！ \| こはろぐ](https://kohavrog.com/lilycalinventory) | こはろぐ | VRChat, Unity, Blender, avatar, outfit fitting, shape keys, Animator, networking, shader, lighting |
+| 16 | 2026-12-29 | [VRM 0.x / 1.0 の ARKit 52 BlendShapes・SpringBone・VRChat Quest 軽量化チェック実務 - Qiita](https://qiita.com/almighty3d/items/eadc6bd896a6f3a871a6) | Qiita | VRChat, Unity, avatar, weight editing, armature, shape keys, PhysBone |
 | 16 | 2026-09-08 | [【VRChat】VRChatワールド制作の環境構築：プロジェクトを作ってSDKパネルを開く \| ういやまラボ](https://uhiyama-lab.com/ja/notes/vrchat/world-project-setup) | ういやまラボ | VRChat, Unity, avatar, UdonSharp, networking, lighting |
 | 16 | 2026-07-19 | [【VRChat】アバターもワールドも改変せず、OSCで腕振り移動を自作してVR酔い対策](https://zenn.dev/augma/articles/9012eed92a0956) | Zenn | VRChat, Unity, avatar, networking |
 | 16 | 2026-01-26 | [【VRChat】Modular Avatarで衣装のオンオフ＋シェイプキーも連動させよう - 一年中こたつ出てる](https://kxn4t.hatenablog.com/entry/2026/01/26/163232) | Hatena Blog | VRChat, Unity, Blender, avatar, outfit fitting, weight editing, armature, shape keys, Expression Menu, Animator, PhysBone, networking, optimization |
@@ -38,6 +39,7 @@ slug: /community-practice/candidates
 | 16 | 2025-12-19 | [【VRChat】デバッグとテストの基本：Debug.Log・ClientSimの使い方 \| ういやまラボ](https://uhiyama-lab.com/ja/notes/vrchat/udonsharp-debugging-testing) | ういやまラボ | VRChat, Unity, UdonSharp, networking |
 | 16 | 2025-02-03 | [【VRChat】『あなたらしさ』は髪色から！アバターの髪色を簡単＆自由に改変する方法と最強ツールを紹介します！ \| こはろぐ](https://kohavrog.com/hair_customize) | こはろぐ | VRChat, Unity, Blender, avatar, outfit fitting, shader, lighting, optimization |
 | 16 | 2023-12-05 | [【AAO: Avatar Optimizer】できる範囲でやるアバター最適化 - 一年中こたつ出てる](https://kxn4t.hatenablog.com/entry/2023/12/05/200641) | Hatena Blog | VRChat, Unity, Blender, avatar, outfit fitting, armature, shape keys, Expression Menu, Animator, PhysBone, networking, shader, lighting, optimization, automation |
+| 15 | 2026-12-29 | [VRChat VCC / ALCOM 対応の無料アバター性能チェッカーを静的 VPM リポジトリ (index.json) で公開した実装メモ (Unity 2022.3 / MIT) - Qiita](https://qiita.com/almighty3d/items/fccc34faacad54aed4df) | Qiita | VRChat, Unity, avatar, armature, shape keys, Animator, optimization |
 | 15 | 2026-12-21 | [変換元アバター不要の3D衣装フィットをBVH符号付き距離と24姿勢QPで実装する](https://zenn.dev/osukeaso/articles/morphforge-avatar-bvh-qp-fitting) | Zenn | VRChat, Unity, avatar, outfit fitting, weight editing, armature, shape keys, shader, optimization |
 | 15 | 2026-12-16 | [【Unity/VRM】MixamoやFBXダンスで「肩がねじれる・脇が潰れる」原因をクォータニオン分解で直すC#実装（無料診断＆モーション配](https://zenn.dev/goreunzip/articles/e08651ba332f66) | Zenn | VRChat, Unity, Blender, avatar, armature, shape keys, automation |
 | 15 | 2026-12-13 | [VRChat向けワールドアセット制作フローざっくり解説](https://zenn.dev/somahc/articles/c84726b9737617) | Zenn | VRChat, Unity, Blender, shader, lighting |
