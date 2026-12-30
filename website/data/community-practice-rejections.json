@@ -3,6 +3,38 @@
   "classifier_version": 2,
   "items": [
     {
+      "url": "https://kxn4t.hatenablog.com/entry/2026/12/31/000000",
+      "title": "2026年を振り返って - 一年中こたつ出てる",
+      "source": "Hatena Blog",
+      "source_id": "hatena-kxn4t",
+      "rejected_at": "2026-12-30T21:39:48.934Z",
+      "classifier_version": 2,
+      "score": 8,
+      "decision": "reject-no-implementation",
+      "signals": [
+        "vrchat-in-body:+2",
+        "technical-evidence>=2:+2",
+        "technical-evidence>=5:+2",
+        "procedure-evidence>=3:+2"
+      ]
+    },
+    {
+      "url": "https://qiita.com/almighty3d/items/2cafd6f4246626ecb229",
+      "title": "画像1枚からVRM・PMX・FBX対応の3Dキャラクターを自動生成するREST API実装ガイド（Bearer認証・Node.js/curl） - Qiita",
+      "source": "Qiita",
+      "source_id": "qiita-unity",
+      "rejected_at": "2026-12-30T21:39:48.934Z",
+      "classifier_version": 2,
+      "score": 8,
+      "decision": "reject-no-implementation",
+      "signals": [
+        "vrchat-in-body:+2",
+        "procedural-title:+3",
+        "technical-evidence>=2:+2",
+        "code-block:+1"
+      ]
+    },
+    {
       "url": "https://zenn.dev/batabororon/articles/2614b1baaeeb09",
       "title": "【VRChat・3D制作者向け確定申告2026】BOOTH売上CSV仕訳変換・共同制作レベニューシェア分配・PC40万特例まとめ",
       "source": "Zenn",
